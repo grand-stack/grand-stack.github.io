@@ -17,6 +17,7 @@ const hugo = readFileSync(join(root, "hugo.toml"), "utf8");
 const org = hugo.match(/githubOrg\s*=\s*"([^"]+)"/)?.[1] ?? "grand-stack";
 const branch = manifest.githubBranch ?? "main";
 const workspace = resolve(root, manifest.workspace);
+const featured = manifest.featured ?? [];
 const repoDir = (id) => join(workspace, id);
 
 const missing = manifest.repos.filter((r) => !existsSync(repoDir(r.id)));
@@ -84,7 +85,7 @@ function rewrite(md, file, repo) {
 }
 
 const q = (s) => JSON.stringify(s);
-const docsData = { repos: [] };
+const docsData = { featured, repos: [] };
 for (const repo of manifest.repos) {
   const entry = { id: repo.id, blurb: repo.blurb, pages: [] };
   repo.pages.forEach((page, index) => {

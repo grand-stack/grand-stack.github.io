@@ -1,6 +1,13 @@
 {
   "githubBranch": "main",
   "workspace": "..",
+  "featured": [
+    {
+      "title": "Building a GraphQL API on Neo4j: a guided tour",
+      "blurb": "A nine-part conversation from \"why GraphQL on a graph\" to building your own app, built on the blocks below.",
+      "url": "/docs/grandstack/guide/"
+    }
+  ],
   "repos": [
     {
       "id": "grandstack",

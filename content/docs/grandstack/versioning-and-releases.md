@@ -1,7 +1,7 @@
 ---
 title: "Versioning and releases"
 description: "Every repository uses semantic versions as git tags (v0.6.0). A change that adds behaviour bumps the minor version while we are below 1.0; a fix or a docs-only change..."
-weight: 8
+weight: 18
 repo: "grandstack"
 section: "Project"
 source: "docs/versioning-and-releases.md"

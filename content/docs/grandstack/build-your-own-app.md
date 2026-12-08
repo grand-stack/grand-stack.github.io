@@ -1,7 +1,7 @@
 ---
 title: "Build your own app"
 description: "This guide takes the GRANDstack repos and turns them into an app for your own data. The worked example is a small library: Books, Authors and Genres, with a..."
-weight: 4
+weight: 14
 repo: "grandstack"
 section: "Guides"
 source: "docs/build-your-own-app.md"

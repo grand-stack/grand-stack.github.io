@@ -20,6 +20,47 @@
           "section": "Concepts"
         },
         {
+          "file": "docs/guide/index.md",
+          "section": "Guided tour",
+          "slug": "guide"
+        },
+        {
+          "file": "docs/guide/00-why-graphql-on-graph.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/01-schema-to-api.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/02-reading-the-graph.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/03-writing-the-graph.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/04-beyond-the-generated-api.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/05-a-front-end.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/06-your-own-data.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/07-making-it-real.md",
+          "section": "Guided tour"
+        },
+        {
+          "file": "docs/guide/08-going-further.md",
+          "section": "Guided tour"
+        },
+        {
           "file": "docs/build-your-own-app.md",
           "section": "Guides"
         },

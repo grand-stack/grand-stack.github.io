@@ -1,7 +1,7 @@
 ---
 title: "Releasing, CI and the website"
 description: "How code is checked, how a release is made, and how every release reaches grandstack.ai. All of it runs as GitHub Actions in the grand-stack organisation. The shared..."
-weight: 9
+weight: 19
 repo: "grandstack"
 section: "Project"
 source: "docs/releasing.md"

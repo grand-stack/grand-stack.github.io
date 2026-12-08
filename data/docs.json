@@ -20,6 +20,56 @@
           "section": "Concepts"
         },
         {
+          "url": "/docs/grandstack/guide/",
+          "title": "Building a GraphQL API on Neo4j: a guided tour",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/00-why-graphql-on-graph/",
+          "title": "Part 0 — Why GraphQL on a graph",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/01-schema-to-api/",
+          "title": "Part 1 — From a schema to a running API",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/02-reading-the-graph/",
+          "title": "Part 2 — Reading the graph",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/03-writing-the-graph/",
+          "title": "Part 3 — Writing the graph",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/04-beyond-the-generated-api/",
+          "title": "Part 4 — Beyond the generated API",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/05-a-front-end/",
+          "title": "Part 5 — A front end",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/06-your-own-data/",
+          "title": "Part 6 — Your own data",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/07-making-it-real/",
+          "title": "Part 7 — Making it real",
+          "section": "Guided tour"
+        },
+        {
+          "url": "/docs/grandstack/08-going-further/",
+          "title": "Part 8 — Going further",
+          "section": "Guided tour"
+        },
+        {
           "url": "/docs/grandstack/build-your-own-app/",
           "title": "Build your own app",
           "section": "Guides"

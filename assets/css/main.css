@@ -120,6 +120,7 @@ h2.title { text-align: center; font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spa
 .card h3 + p + pre { margin-top: auto; }
 .card .more { margin-top: auto; font-size: .9rem; }
 a.card { color: inherit; } a.card:hover { text-decoration: none; border-color: var(--accent); }
+.card.featured { border-color: var(--accent); }
 .step .n { position: absolute; top: -.8rem; left: 1rem; background: var(--accent); color: #fff; font: 600 .8rem var(--font-mono); padding: .15rem .55rem; border-radius: 6px; }
 .step { padding-top: 1.7rem; }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.4rem; justify-content: center; }

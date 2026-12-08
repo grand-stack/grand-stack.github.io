@@ -8,7 +8,14 @@
 {{- else }}
 <div class="wrap"><div class="page-title-area prose" style="max-width:var(--measure)">
   <h1>Documentation</h1>
-  <p>Seven repositories, each with its own docs. Start with the umbrella's architecture page, then pick the layer you are working on. Every repo also has an <strong>AGENTS.md</strong> for coding agents.</p>
+  <p>Seven repositories, each with its own docs. New here? Start with the guided tour, then pick the layer you are working on. Every repo also has an <strong>AGENTS.md</strong> for coding agents.</p>
+  {{- with hugo.Data.docs.featured }}
+  <div class="grid two" style="margin-top:1.6rem">
+    {{- range . }}
+    <a class="card featured" href="{{ .url }}"><h3>{{ .title }}</h3><p>{{ .blurb }}</p><span class="more">Start here →</span></a>
+    {{- end }}
+  </div>
+  {{- end }}
   <div class="grid" style="margin-top:1.6rem">
     {{- range hugo.Data.docs.repos }}
     <a class="card" href="/docs/{{ .id }}/"><h3>{{ .id }}</h3><p>{{ .blurb }}</p><span class="more">{{ len .pages }} pages →</span></a>

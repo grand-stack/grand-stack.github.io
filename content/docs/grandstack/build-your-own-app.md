@@ -22,11 +22,19 @@ You will:
 
 Time: about 20 minutes. You need Docker or Podman with compose, Node 22 or later, and the three repositories (`grandstack`, `grandstack-server`, `grandstack-web`) side by side in one folder.
 
+> **A Books template is already here.** `my-app/schema.graphql`, `my-app/books.cypher` and `compose.books.yaml` are in this repository, so you can run the example out of the box:
+>
+> ```sh
+> docker compose -p mybooks -f compose.yaml -f compose.books.yaml up --build neo4j server
+> ```
+>
+> The `scripts/check-books.sh` script runs a nested read, a nested write and a read-back against it. Copy the two `my-app/` files and rename them to make the example your own; the steps below show what each file does and why.
+
 ## Part 1: the server
 
 ### 1. Write the schema
 
-Create `grandstack/my-app/schema.graphql`. Rules (details in the server's `docs/schema-guide.md`): every type that is stored in Neo4j needs `@node`, relationships are declared from both sides, and every type and field should have a description.
+The template `grandstack/my-app/schema.graphql` is in this repository (copy it to make your own). Rules (details in the server's `docs/schema-guide.md`): every type that is stored in Neo4j needs `@node`, relationships are declared from both sides, and every type and field should have a description.
 
 ```graphql
 """A book in the library."""
@@ -74,7 +82,7 @@ type Wrote @relationshipProperties {
 
 ### 2. Write the seed
 
-Create `grandstack/my-app/books.cypher`. Statements end with a semicolon at the end of a line, use `MERGE` so reloading is safe, and the first line carries a version.
+The template `grandstack/my-app/books.cypher` is in this repository (copy it to make your own). Statements end with a semicolon at the end of a line, use `MERGE` so reloading is safe, and the first line carries a version.
 
 ```cypher
 // seed-version: 1
@@ -97,7 +105,7 @@ Map keys in Cypher are bare words (`title:`), not quoted strings.
 
 ### 3. Point the server at them
 
-Create `grandstack/compose.books.yaml`. It overrides the `server` service so the image uses your files and settings instead of the Movies ones, with no rebuild:
+The template `grandstack/compose.books.yaml` is in this repository. It overrides the `server` service so the image uses your files and settings instead of the Movies ones, with no rebuild:
 
 ```yaml
 services:

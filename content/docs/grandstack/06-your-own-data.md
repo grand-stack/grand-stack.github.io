@@ -118,10 +118,12 @@ Then start only Neo4j and the server under their own project name, so the Movies
 docker compose -p mybooks -f compose.yaml -f compose.books.yaml up --build neo4j server
 ```
 
-The log should say `Loaded seed` and `GraphQL ready at http://localhost:4000/graphql`. From here,
-everything the library generates for `Book` works with no more code: filters, sorting,
-`booksConnection` with `totalCount`, and create, update and delete. The full end-to-end build —
-including a typed front end on the Books data — is in the
+The log should say `Loaded seed` and `GraphQL ready at http://localhost:4000/graphql`. These three
+files are provided as a template in the repository — `compose.books.yaml` and the two `my-app/`
+files — so you can run this example out of the box, and `scripts/check-books.sh` runs a nested read,
+a nested write and a read-back against it. From here, everything the library generates for `Book`
+works with no more code: filters, sorting, `booksConnection` with `totalCount`, and create, update
+and delete. The full end-to-end build — including a typed front end on the Books data — is in the
 [build-your-own-app](https://www.grandstack.ai/docs/grandstack/build-your-own-app/) tutorial.
 
 ## A schema from a graph you already have
@@ -140,8 +142,8 @@ introspect is not one this server built, so it shouldn't be reseeded or refreshe
 
 ## Try it
 
-With the stack up (from the [index](https://www.grandstack.ai/docs/grandstack/guide/#start-the-stack-once)),
-and your `my-app/schema.graphql` and `my-app/books.cypher` in place:
+With the stack up (from the [index](https://www.grandstack.ai/docs/grandstack/guide/#start-the-stack-once)) —
+the `my-app/` template and `compose.books.yaml` are in the repository, so start on them:
 
 1. **Start on your data** — run the `mybooks` command above and watch for `Loaded seed`.
 2. **Query it** — `curl -s localhost:4000/graphql -H 'content-type: application/json' -d
@@ -151,6 +153,8 @@ and your `my-app/schema.graphql` and `my-app/books.cypher` in place:
    creating a new one with `role` on the edge, then read it back.
 4. **Change the seed** — edit `books.cypher`, bump `// seed-version`, and restart: the database
    reloads. Without a bump, nothing happens.
+5. **Run the check** — `sh scripts/check-books.sh` (with the Books stack up) runs a nested read, a
+   nested write and a read-back, then cleans up the test data.
 
 ## Check
 

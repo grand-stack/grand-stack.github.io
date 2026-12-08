@@ -71,13 +71,13 @@ to also delete the data. The full steps are in the
 | --- | --- | --- |
 | 0 | [Why GraphQL on a graph](https://www.grandstack.ai/docs/grandstack/00-why-graphql-on-graph/) | Say why the two fit, what the library gives for free, and where the stack sits |
 | 1 | [From a schema to a running API](https://www.grandstack.ai/docs/grandstack/01-schema-to-api/) | Read the schema, predict what's generated, run the server and query it |
-| 2 | [Reading the graph](https://www.grandstack.ai/docs/grandstack/02-reading-the-graph/) | Write nested queries, filters, sorting, pagination and connections _(coming)_ |
-| 3 | [Writing the graph](https://www.grandstack.ai/docs/grandstack/03-writing-the-graph/) | Create, update and delete, including the relationship-diff rule and stored counts _(coming)_ |
-| 4 | [Beyond the generated API](https://www.grandstack.ai/docs/grandstack/04-beyond-the-generated-api/) | Add `@cypher` fields, custom mutations and server plugins _(coming)_ |
-| 5 | [A front end](https://www.grandstack.ai/docs/grandstack/05-a-front-end/) | Build a typed React page that reads the API _(coming)_ |
-| 6 | [Your own data](https://www.grandstack.ai/docs/grandstack/06-your-own-data/) | Point the stack at your own graph or schema and seed it _(coming)_ |
-| 7 | [Making it real](https://www.grandstack.ai/docs/grandstack/07-making-it-real/) | Add login, agents and federation as opt-in layers _(coming)_ |
-| 8 | [Going further](https://www.grandstack.ai/docs/grandstack/08-going-further/) | Know the limits and the next steps _(coming)_ |
+| 2 | [Reading the graph](https://www.grandstack.ai/docs/grandstack/02-reading-the-graph/) | Write nested queries, filters, sorting, pagination and connections |
+| 3 | [Writing the graph](https://www.grandstack.ai/docs/grandstack/03-writing-the-graph/) | Create, update and delete, including the relationship-diff rule and stored counts |
+| 4 | [Beyond the generated API](https://www.grandstack.ai/docs/grandstack/04-beyond-the-generated-api/) | Add `@cypher` fields, custom mutations and server plugins |
+| 5 | [A front end](https://www.grandstack.ai/docs/grandstack/05-a-front-end/) | Build a typed React page that reads the API |
+| 6 | [Your own data](https://www.grandstack.ai/docs/grandstack/06-your-own-data/) | Point the stack at your own graph or schema and seed it |
+| 7 | [Making it real](https://www.grandstack.ai/docs/grandstack/07-making-it-real/) | Add login, agents and federation as opt-in layers |
+| 8 | [Going further](https://www.grandstack.ai/docs/grandstack/08-going-further/) | Know the limits and the next steps |
 
 ## What this guide is, and is not
 

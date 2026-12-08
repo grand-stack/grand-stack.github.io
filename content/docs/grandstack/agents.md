@@ -1,7 +1,7 @@
 ---
 title: "Agent guide"
 description: "For coding agents (Claude Code or any other) and the people directing them. It says what the system is, where to change what, how to verify, and what goes wrong. It..."
-weight: 6
+weight: 16
 repo: "grandstack"
 section: "Agents"
 source: "docs/agents.md"

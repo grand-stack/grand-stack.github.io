@@ -1,7 +1,7 @@
 ---
 title: "AGENTS.md: guide for coding agents"
 description: "Compose stack plus the overview docs for GRANDstack (GraphQL on Neo4j: grandstack-server, grandstack-web). Read docs/agents.md first; it covers the mental model,..."
-weight: 7
+weight: 17
 repo: "grandstack"
 section: "Agents"
 source: "AGENTS.md"
